@@ -30,7 +30,6 @@ public class JwtUtil {
     }
 
     //    JWT related code ----------------------------------------------------------
-//= "4261656C64756E67548A4261656C64756E67548A4261656C64756E67548A"
     //the secret string
     @Value("${jwt.secret}")
     private String jwtSecret;
